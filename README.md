@@ -122,7 +122,7 @@ Profiles: **`standard`** (local Docker), **`slurm`** (SLURM executor + Singulari
 ## Testing
 
 ```bash
-pytest -q            # 32 unit tests on the pure helpers (needs a working numpy env)
+pytest -q            # 42 unit tests on the pure helpers (needs a working numpy env)
 nextflow run . -profile test --entry gw20 -stub   # DAG-wiring smoke test
 ```
 
